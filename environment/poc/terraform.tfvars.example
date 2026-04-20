@@ -1,0 +1,20 @@
+
+# This is used to setup region
+region = "eu-west-2"  
+
+#If you intend to change the region, please change it in terraform.tfvars
+
+# Required for certificate 
+domain  = "your-domain.com"
+zone_id = "ZXXXXXXXXXXXXXXXXXXXX"
+
+# Allowed cidrs 
+allowed_inbound_cidrs = [
+  "203.0.113.10/32",   # Office - London
+  "198.51.100.5/32",   # VPN endpoint
+  "192.0.2.20/32",     # Auditor access
+]
+
+#The vpc cidr has been defaulted as below, 
+#if conflict please change the value in vpc module, variable.tf
+# altium_vpc_cidr_block = "172.0.0.0/16"
